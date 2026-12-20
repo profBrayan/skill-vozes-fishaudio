@@ -11,6 +11,26 @@ vídeo ──► Demucs (só a voz) ──► escolher personagem ──► cort
                                     VOZ.md (ID da voz + onde está a chave)
 ```
 
+## Resumo do projeto
+
+**O problema:** você tem um vídeo (filme, série, animação, gravação) e quer a voz de *um* personagem para
+gerar novas falas, mas o áudio vem misturado com trilha sonora, efeitos, ruído e outras vozes.
+
+**A solução:** este projeto automatiza o caminho completo, pensado para quem não é técnico e também para IAs
+que conduzem o usuário:
+
+1. **Isola as vozes** do vídeo com o [Demucs](https://github.com/adefossez/demucs) (remove música, ruído e efeitos);
+2. **Identifica os personagens** e deixa você ouvir uma prévia de cada um para escolher;
+3. **Corta só as falas limpas** do personagem escolhido, somando **menos de 90 segundos**;
+4. **Cria a voz na [Fish Audio](https://fish.audio)** e gera um documento (`VOZ.md`) com o **ID da voz** e o
+   **nome da variável da chave de API** (a chave em si nunca é gravada);
+5. **Gera falas** novas com essa voz, pela API ou pelo site da plataforma.
+
+**Custos:** as ferramentas locais são gratuitas; a **API** da Fish Audio (por consumo) e a **geração direto na
+plataforma** (plano pago) são serviços pagos.
+
+**Uso responsável:** só clone vozes que você tem direito de usar (veja [docs/ETICA_E_LEGAL.md](docs/ETICA_E_LEGAL.md)).
+
 ## O que você recebe no final
 
 Em `saida/<personagem>/`:
@@ -55,6 +75,11 @@ Detalhes e como não ter surpresa na fatura: [docs/CUSTOS.md](docs/CUSTOS.md).
 
 - Segredos só no `.env`. Veja [SECURITY.md](SECURITY.md).
 - Clone apenas vozes que você **tem direito de usar**. Veja [docs/ETICA_E_LEGAL.md](docs/ETICA_E_LEGAL.md).
+
+## Contribuir e licença
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) e [LICENSE](LICENSE) (MIT).
+O software é MIT; **as vozes e vídeos que você processar não** — os direitos deles continuam com os donos.
 
 ## Para IAs / agentes
 

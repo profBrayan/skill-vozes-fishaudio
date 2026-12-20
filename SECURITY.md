@@ -24,8 +24,8 @@ Regras:
 ## Dados sensíveis
 
 Vídeos e vozes são dados pessoais (voz é dado biométrico pela LGPD). `entrada/`, `trabalho/` e `saida/` ficam
-fora do Git. O repositório é **privado**; mantenha assim.
+fora do Git (`.gitignore`). Nunca os envie em issues ou pull requests, mesmo com o repositório público.
 
 ## Reportar problema
 
-Abra uma issue **sem** incluir chaves ou trechos de `.env`.
+Vulnerabilidades: use *Security → Report a vulnerability* do GitHub (relato privado). Demais problemas: abra uma issue **sem** incluir chaves ou trechos de `.env`.

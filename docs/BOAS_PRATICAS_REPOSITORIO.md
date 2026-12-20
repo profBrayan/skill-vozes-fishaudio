@@ -32,7 +32,17 @@ Referência para criar repositórios de "skills" que IAs e leigos consigam segui
 - Previews de áudio para decidir sem entender de áudio.
 
 ## Segurança
-- Repositório **privado** por conter fluxo de dados pessoais/voz.
+- O código pode ser público porque **nenhum dado pessoal ou segredo** vive nele: vídeos, vozes e chaves ficam só na máquina do usuário.
 - Segredos só em `.env`; chave de uso exclusivo; limite de gasto; nada de segredo em saída/log.
 - Proteja a branch principal e ative *secret scanning* / *push protection* no GitHub (Settings → Code security).
 - Mídia fora do Git (use armazenamento próprio).
+
+## Checklist antes de tornar público
+- [x] Nenhum segredo, e-mail, caminho local ou nome pessoal em arquivos **nem no histórico** (`git log -p` / varredura)
+- [x] `.env.example` sem valores reais; `.gitignore` cobrindo `.env`, mídia e saídas
+- [x] Commits com e-mail `noreply` do GitHub
+- [x] `LICENSE`, `README`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`
+- [x] Modelos de issue/PR que alertam para não colar segredos
+- [x] Aviso de ética/direitos sobre vozes
+- [ ] Ativar *secret scanning* + *push protection* e proteção da branch `main`
+- [ ] Revogar qualquer chave que alguma vez tenha sido usada em testes
