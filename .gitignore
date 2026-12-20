@@ -1,0 +1,28 @@
+# Segredos
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Mídia e resultados (dados pessoais / pesados)
+entrada/*
+trabalho/
+saida/
+!entrada/.gitkeep
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
