@@ -15,6 +15,14 @@ saida/
 *.mkv
 *.wav
 *.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.webm
+*.zip
+*.7z
+*.rar
 
 # Python
 .venv/

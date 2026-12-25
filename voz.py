@@ -233,7 +233,15 @@ def cmd_clonar(a):
     if not vid:
         sys.exit(f"ERRO: resposta sem _id: {r.text[:300]}")
     (SAIDA / slug / "voz.json").write_text(
-        json.dumps({"titulo": a.titulo, "reference_id": vid}, indent=1, ensure_ascii=False),
+        json.dumps(
+            {
+                "titulo": a.titulo,
+                "reference_id": vid,
+                "_aviso": "Arquivo privado: contem o identificador da voz. Nao publique nem compartilhe sem necessidade.",
+            },
+            indent=1,
+            ensure_ascii=False,
+        ),
         encoding="utf-8")
     modelo = (RAIZ / "templates" / "VOZ.md").read_text(encoding="utf-8")
     doc = (modelo.replace("{{TITULO}}", a.titulo).replace("{{SLUG}}", slug)

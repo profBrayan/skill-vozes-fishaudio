@@ -1,6 +1,9 @@
 # Voz: {{TITULO}}
 
 > Documento gerado por `skill-vozes-fishaudio`. **Não contém a chave de API** (de propósito).
+>
+> **Documento privado:** ele contém o identificador da voz. Não é uma credencial,
+> mas não publique nem compartilhe este arquivo ou o `voz.json` sem necessidade.
 
 ## Identificação da voz
 
@@ -12,7 +15,8 @@
 | Plataforma | Fish Audio (https://fish.audio) |
 | Visibilidade | privada |
 
-O ID da voz **não é segredo crítico**, mas só funciona com a conta que o criou (voz privada).
+O ID da voz **não é uma credencial** e só funciona com a conta que o criou (voz privada),
+mas deve ser tratado como informação privada da sua conta.
 
 ## Chave de API
 

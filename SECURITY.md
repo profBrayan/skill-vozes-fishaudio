@@ -26,6 +26,22 @@ Regras:
 Vídeos e vozes são dados pessoais (voz é dado biométrico pela LGPD). `entrada/`, `trabalho/` e `saida/` ficam
 fora do Git (`.gitignore`). Nunca os envie em issues ou pull requests, mesmo com o repositório público.
 
+O identificador da voz gravado em `VOZ.md` e `voz.json` não é uma credencial,
+mas é informação privada da conta. Não publique nem compartilhe esses arquivos
+sem necessidade.
+
+## Dependências e modelos externos
+
+- Instale em ambiente virtual isolado, a partir do índice oficial padrão do
+  `pip`, usando as faixas com teto de `requirements.txt`.
+- `torch` e `torchaudio` devem permanecer na mesma série menor. Subir versão
+  exige testar isolar, detectar personagens, cortar, clonar e falar.
+- Modelos baixados no uso: `htdemucs` pela biblioteca Demucs e
+  `pyannote/speaker-diarization-3.1` com `pyannote/segmentation-3.0` pelo
+  Hugging Face. Confira o nome exato na origem oficial e não baixe modelo de
+  link de terceiro.
+- Token do Hugging Face somente de leitura, guardado no `.env` local.
+
 ## Reportar problema
 
 Vulnerabilidades: use *Security → Report a vulnerability* do GitHub (relato privado). Demais problemas: abra uma issue **sem** incluir chaves ou trechos de `.env`.
